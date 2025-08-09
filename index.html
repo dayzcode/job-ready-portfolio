@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Matthew Devine • Software Developer</title>
+  <meta name="description" content="Portfolio of Matthew Devine — React/TypeScript, Python, real-world projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="logo" href="#top">MD</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="btn" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div>
+        <h1>Hi, I’m <span class="accent">Matthew Devine</span>.</h1>
+        <p class="lead">
+          Junior software developer focused on <strong>React + TypeScript</strong> and <strong>Python APIs</strong>.
+          I build clean, production‑ready features and ship fast.
+        </p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn ghost" target="_blank" rel="noopener" href="https://github.com/dayzcode">GitHub</a>
+        </div>
+      </div>
+      <img class="hero-img" src="./assets/portrait-placeholder.png" alt="Portrait placeholder">
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <!-- Project 1 -->
+        <article class="card">
+          <div class="card-body">
+            <h3>FinTech Watchlist (React + TS)</h3>
+            <p>
+              Real-time watchlist with sorting, filtering, and API data.
+              Clean components, custom hooks, and sensible state management.
+            </p>
+            <ul class="tags">
+              <li>React</li><li>TypeScript</li><li>Vite</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn ghost" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+          <div class="card-body">
+            <h3>Job Tracker (Full‑Stack)</h3>
+            <p>
+              Track applications, statuses, notes. React frontend + Python (Flask) API + SQLite.
+              Deployed and ready for real use.
+            </p>
+            <ul class="tags">
+              <li>React</li><li>Flask</li><li>SQLite</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn ghost" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+          <div class="card-body">
+            <h3>SipWise (iOS concept)</h3>
+            <p>
+              Mindful drinking app concept: units per drink, weekly progress, insights.
+              Product thinking + clean UI mock.
+            </p>
+            <ul class="tags">
+              <li>SwiftUI</li><li>CoreData</li><li>UX</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+            <a class="btn ghost" href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>React, TypeScript, Vite</li>
+        <li>Python, Flask/Django</li>
+        <li>REST APIs, JSON</li>
+        <li>SQL (SQLite/Postgres)</li>
+        <li>Git, GitHub, CI basics</li>
+        <li>Deploy: Vercel, Render</li>
+      </ul>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>About</h2>
+      <p>
+        CS grad focused on building things that work in the real world.
+        I like clean code, pragmatic architecture, and fast feedback loops.
+        Strong interest in FinTech and developer tooling.
+      </p>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Contact</h2>
+      <form class="contact-form" action="mailto:your.email@example.com" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" rows="5" placeholder="Message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <p class="muted small">Prefer email? your.email@example.com</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Matthew Devine — <a href="https://github.com/dayzcode" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
